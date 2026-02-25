@@ -1,0 +1,89 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-size: 1.05em;
+    font-family: "Google Sans", sans-serif;
+}
+
+header {
+    background: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 2px 3px black;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+h1 {
+    color: #D62828 ;
+    font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 2em;
+}
+
+main {
+    padding: 60px 100px;
+    background: linear-gradient(90deg,#aeebf0,#ccccf1 );
+}
+
+nav a {
+    color: rgb(33, 9, 117);
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 700;
+}
+
+a:hover {
+  color: #1f77cf;
+}
+
+h2 {
+    color: #1f77cf;
+    font-size: 1.3em;
+    text-align: center;
+}
+
+.premier {
+     margin-top: 20px;
+    margin-bottom: 80px;
+    padding: 10px;
+    border-radius: 20px;
+    background: #EBF2FA;
+}
+
+.container {
+
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+
+.container div {
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #EBF2FA;
+    border-radius: 30px;
+
+}
+
+span {
+    font-weight: 550;
+}
+
+table {
+    margin-bottom: 80px;
+}
+
+footer {
+    background: white;
+    padding: 15px
+}
+
+footer p{
+    text-align: center;
+}
